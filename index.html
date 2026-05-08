@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>我的个人博客</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .header {
+            text-align: center;
+            padding: 20px;
+            background-color: #2c3e50;
+            color: white;
+            border-radius: 8px;
+        }
+        .content {
+            background-color: white;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+        .image-section {
+            margin: 20px 0;
+            text-align: center;
+        }
+        .image-section img {
+            max-width: 100%;
+            border-radius: 8px;
+        }
+        .image-note {
+            color: #666;
+            font-size: 14px;
+            margin-top: 8px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>欢迎来到我的个人博客</h1>
+        <p>分享技术，记录生活</p>
+    </div>
+
+    <div class="content">
+        <h2>关于我</h2>
+        <p>你好！我是XXX，一名热爱编程的开发者。</p>
+
+        <!-- 图片1：绝对路径（网络图片） -->
+        <div class="image-section">
+            <h3>示例图片1（绝对路径）</h3>
+            <img src="https://picsum.photos/id/1/600/300" alt="绝对路径图片">
+            <div class="image-note">
+                引用方式：绝对路径<br>
+                src="https://picsum.photos/id/1/600/300"
+            </div>
+        </div>
+
+        <!-- 图片2：相对路径（本地图片） -->
+        <div class="image-section">
+            <h3>示例图片2（相对路径）</h3>
+            <img src="images/myphoto.jpg" alt="相对路径图片">
+            <div class="image-note">
+                引用方式：相对路径<br>
+                src="images/myphoto.jpg"
+            </div>
+        </div>
+
+        <h2>最新文章</h2>
+        <ul>
+            <li>GitHub Pages 搭建个人博客教程</li>
+            <li>Java Web 开发学习笔记</li>
+            <li>前端开发技术分享</li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2026 我的个人博客 | 基于 GitHub Pages 搭建</p>
+    </div>
+</body>
+</html>
